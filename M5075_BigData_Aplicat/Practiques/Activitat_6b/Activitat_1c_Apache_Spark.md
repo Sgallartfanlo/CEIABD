@@ -299,5 +299,3 @@ Databricks integra diferents tecnologies de Big Data i intel·ligència artifici
 | first() | Obtenir la primera fila |
 | filter() | Filtrar files segons una condició |
 | contains() | Construir una condició de coincidència de text |
-
-> Conversió del PDF a Markdown: s'han conservat tots els passos i apartats. Les comandes de les captures s'han transcrit o reconstruït; el nom del fitxer, el nom de l'aplicació i la ruta del volum són exemples adaptables. Les captures originals no s'incrusten. El diagrama Mermaid és una síntesi del text original. No s'ha tornat a executar la pràctica.
