@@ -1,18 +1,6 @@
 # Activitat 5: Justificar Fonts de Dades i Tipologies de Dades en Big Data
 
 > **Mòdul:** M5074 Sistemes de Big Data
->
-> **Unitat Formativa / Tema:** Gestió, Tipologia i Identificació de Fonts de Dades
->
-> **Cicle Formatiu:** Curs d'Especialització en IA & BD (ASIX / DAW / DAM)
->
-> **Centre:** Institut Sa Palomera (Generalitat de Catalunya — Departament d'Educació i FP)
->
-> **Curs Acadèmic:** 2026/2027
->
-> **Autor de la pràctica:** Sergi Gallart Fanlo
->
-> **Professor:** Francesc Barragán
 
 ---
 
